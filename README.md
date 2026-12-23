@@ -37,14 +37,25 @@ Software Engineer bridging **Full-Stack & Mobile Engineering**, **Network Securi
 | **[kcna-interactive-quiz](https://github.com/Felobater-Dawoud/kcna-interactive-quiz)** | Interactive exam-preparation web application and comprehensive question bank for the CNCF Kubernetes and Cloud Native Associate (KCNA) certification. | `HTML5`, `CSS3`, `JavaScript`, `Kubernetes` |
 | **[perfume-ecommerce-storefront](https://github.com/Felobater-Dawoud/perfume-ecommerce-storefront)** | Luxury fragrance storefront featuring multi-facet catalog filtering, persistent guest cart state, and a streamlined WhatsApp checkout workflow. | `Next.js`, `TypeScript`, `Tailwind CSS`, `Jest`, `Cypress` |
 | **[NexaMart](https://github.com/Felobater-Dawoud/NexaMart)** | Multi-page responsive e-commerce web application implementing client-side authentication, product catalog browsing, and shopping cart management. | `HTML5`, `CSS3`, `JavaScript`, `Bootstrap` |
+| **[Medaura Healthcare Platform](https://www.behance.net/felobatsoliman)** | End-to-end UI/UX case study published on Behance UI/UX Portfolio, designing accessible patient journeys and streamlined digital healthcare workflows. | `UI/UX Design`, `Figma`, `Adobe XD`, `Behance` |
 
 ## Credentials & Leadership
 
-- **Networking & Infrastructure Instruction:** Certified Cisco Networking Academy Instructor (**CCNA**, **CCNP Enterprise**, **CyberOps**, **DevNet**) & **CCST**
-- **Artificial Intelligence:** **Google AI Professional Certificate** & **Huawei HCIA-AI**
-- **Finance & Corporate Experience:** **CMA (Parts 1 & 2)** & **CIB Summer Internship Alumnus**
+- **Technical Leadership & Speaking:** Front-End Board Member at **IEEE Beni-Suef Branch**; International Guest Speaker on AI & UI/UX Workflows (**GHRCEMN, India**).
+- **Networking & Security Instruction:** Certified Cisco Networking Academy Instructor (**CCNA**, **CCNP Enterprise**, **CyberOps**, **DevNet**), **CCST**, and **Certified Cybersecurity Educator Professional (CCEP)**.
+- **Global Fellowships & Cloud:** **Matsuo Lab GCI World 2026** (The University of Tokyo), **Andela x CNCF Kubernetes Program (LFS250)**, **McKinsey.org Forward Program**, and **AWS Academy** (Cloud Practitioner & Solutions Architect).
+- **Artificial Intelligence:** **Google AI Professional Certificate** & **Huawei HCIA-AI**.
+- **Finance & Corporate Experience:** **CMA (Parts 1 & 2)** & **CIB Summer Internship Alumnus**.
 
 ## GitHub Analytics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Felobater-Dawoud/Felobater-Dawoud/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Felobater-Dawoud/Felobater-Dawoud/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/Felobater-Dawoud/Felobater-Dawoud/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Felobater-Dawoud&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="Felobater Dawoud GitHub Stats" height="170" />
