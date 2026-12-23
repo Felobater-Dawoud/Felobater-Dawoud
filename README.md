@@ -3,7 +3,7 @@
 # Felobater Dawoud
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1200&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=34&amp;lines=Full-Stack+%26+Mobile+Engineer;Network+%26+Cloud+Infrastructure;AI+%26+FinTech+Solutions;Certified+Cisco+NetAcad+Instructor" alt="Full-Stack and Mobile Engineer | Network and Cloud Infrastructure | AI and FinTech Solutions | Certified Cisco NetAcad Instructor" />
+  <img src="./assets/typing-subtitle.svg" alt="Full-Stack and Mobile Engineer | Network and Cloud Infrastructure | AI and FinTech Solutions | Certified Cisco NetAcad Instructor" />
 </p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/felobater-dawoud-642977359/)
@@ -72,9 +72,11 @@ Software Engineer bridging **Full-Stack & Mobile Engineering**, **Network Securi
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felobater-Dawoud&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Felobater Dawoud Most Used Languages" height="170" />
 </p>
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</p>
+<div align="center">
+
+![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</div>
 
 ## Support My Work
 
@@ -83,5 +85,5 @@ If you find my open-source projects or educational tools valuable, you can suppo
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Felobater0329)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=1F2937&amp;height=80&amp;section=footer" alt="Footer Banner" width="100%" />
+  <img src="./assets/footer-wave.svg" alt="Footer Banner" width="100%" />
 </p>
