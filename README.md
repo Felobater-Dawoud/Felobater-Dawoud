@@ -1,33 +1,62 @@
-# Felobater-Dawoud
+<div align="center">
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://www.behance.net/felobatsoliman) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felobater-dawoud-642977359/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:01142792668a@gmail.com) 
+# Felobater Dawoud
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<p><strong>Software Engineer &nbsp;|&nbsp; Network &amp; Cloud Infrastructure &nbsp;|&nbsp; AI &amp; FinTech</strong></p>
 
-# 💫 About Me:
-# Software Engineer | Building Secure, Scalable & Financial-Driven Tech Solutions<br><br>With 3+ years of professional experience, split between Software Engineering and Financial Accounting, I specialize in developing secure, high-performance tech solutions backed by solid financial logic. My unique background allows me to bridge the gap between complex engineering, network infrastructure, and strategic business profitability.<br><br>### What makes me a "Rare Hybrid":<br>* **Modern Development:** Expertly crafting seamless user experiences using **React**, **Flutter**, and building robust **Node.js** backends, all integrated with **AI** logic.<br>* **UI/UX & Design:** Designing intuitive interfaces that balance aesthetics with functionality, developed through specialized training with the **Digital Egypt Pioneers Initiative (DEPI)**.<br>* **Network Security:** **CCNA** focused, ensuring every solution is built on a secure and robust infrastructure.<br>* **Financial Mindset:** Studied **CMA (Part 1 & 2)** and worked as a **Financial Manager** for over two years, enabling me to align technical decisions with business profitability.<br><br>---<br><br>### 🔭 About Me:<br>* **🌱 I’m currently learning:** Deepening my knowledge in **AI architectures** and advanced **Backend** patterns.<br>* **💬 Ask me about:** **Frontend (React)**, **Mobile (Flutter)**, **Backend (Node.js)**, **AI**, **UI/UX**, **C++**, and **Network Security**.<br>* **⚡ Fun fact:** I’m a **Chess enthusiast** ♟️ who views coding like a strategic game, a **Guitar player** 🎸 who appreciates harmony in code, and an **Acting fan** 🎭 who loves storytelling through technology.<br><br>> I don’t just write code; I engineer solutions that drive business growth.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/felobater-dawoud-642977359/)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/felobater-dawoud-soliman-samouel/badges)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:01142792668a@gmail.com)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Felobater-Dawoud&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Felobater-Dawoud&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Felobater-Dawoud&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Felobater-Dawoud&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Executive Summary
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Felobater-Dawoud&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Software Engineer bridging **Full-Stack & Mobile Engineering**, **Network Security & Cloud Architecture**, **UI/UX Design**, and **Financial Strategy**. Combining 2+ years in financial accounting and **CMA (Parts 1 & 2)** coursework with enterprise infrastructure discipline to deliver resilient, user-centric systems grounded in commercial economics.
 
---
-[![](https://visitcount.itsvg.in/api?id=Felobater-Dawoud&icon=0&color=0)](https://visitcount.itsvg.in)
+> *"Engineering secure, scalable software aligned with measurable business value."*
 
-  ## 💰 You can help me by Donating
-   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Felobater0329) 
+## Technical Stack
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Domain | Technologies |
+| :--- | :--- |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-1F2937?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1F2937?style=flat-square&logo=css&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-1F2937?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1F2937?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Bootstrap](https://img.shields.io/badge/Bootstrap-1F2937?style=flat-square&logo=bootstrap&logoColor=A855F7) |
+| **Backend & Databases** | ![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express.js](https://img.shields.io/badge/Express.js-1F2937?style=flat-square&logo=express&logoColor=FFFFFF) ![C#](https://img.shields.io/badge/C%23-1F2937?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-1F2937?style=flat-square&logo=dotnet&logoColor=A78BFA) ![C++](https://img.shields.io/badge/C%2B%2B-1F2937?style=flat-square&logo=cplusplus&logoColor=659AD2) ![SQL](https://img.shields.io/badge/SQL-1F2937?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-1F2937?style=flat-square&logo=mongodb&logoColor=47A248) |
+| **Mobile Development** | ![Flutter](https://img.shields.io/badge/Flutter-1F2937?style=flat-square&logo=flutter&logoColor=54C5F8) ![Dart](https://img.shields.io/badge/Dart-1F2937?style=flat-square&logo=dart&logoColor=40C4FF) ![Kotlin](https://img.shields.io/badge/Kotlin-1F2937?style=flat-square&logo=kotlin&logoColor=A97BFF) |
+| **AI & Data** | ![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=FFD43B) ![PyTorch](https://img.shields.io/badge/PyTorch-1F2937?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1F2937?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![Pandas](https://img.shields.io/badge/Pandas-1F2937?style=flat-square&logo=pandas&logoColor=FFFFFF) ![NumPy](https://img.shields.io/badge/NumPy-1F2937?style=flat-square&logo=numpy&logoColor=4DABCF) ![Power BI](https://img.shields.io/badge/Power_BI-1F2937?style=flat-square) ![Amazon QuickSight](https://img.shields.io/badge/Amazon_QuickSight-1F2937?style=flat-square) |
+| **Networking, Cloud & DevOps** | ![Cisco CCNA / CCNP Enterprise](https://img.shields.io/badge/Cisco_%28CCNA_%2F_CCNP_Enterprise%29-1F2937?style=flat-square&logo=cisco&logoColor=049FD9) ![AWS](https://img.shields.io/badge/AWS-1F2937?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1F2937?style=flat-square&logo=kubernetes&logoColor=4E8DF5) ![Linux](https://img.shields.io/badge/Linux-1F2937?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=FFFFFF) |
+| **UI/UX & Design** | ![Figma](https://img.shields.io/badge/Figma-1F2937?style=flat-square&logo=figma&logoColor=F24E1E) ![Adobe XD](https://img.shields.io/badge/Adobe_XD-1F2937?style=flat-square) ![Photoshop](https://img.shields.io/badge/Photoshop-1F2937?style=flat-square) ![Illustrator](https://img.shields.io/badge/Illustrator-1F2937?style=flat-square) |
+
+## Selected Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[OS-Concept-Book-3D](https://github.com/Felobater-Dawoud/OS-Concept-Book-3D)** | Interactive 3D Operating Systems hardware and algorithm simulator for CPU scheduling and memory management, modeled on Silberschatz *Operating System Concepts (10th Ed.)* ([Live Demo](https://os-concept-book-3d.vercel.app)). | `React`, `TypeScript`, `Three.js / R3F`, `Tailwind CSS`, `Vite`, `Zustand`, `Vitest` |
+| **[kcna-interactive-quiz](https://github.com/Felobater-Dawoud/kcna-interactive-quiz)** | Interactive exam-preparation web application and comprehensive question bank for the CNCF Kubernetes and Cloud Native Associate (KCNA) certification. | `HTML5`, `CSS3`, `JavaScript`, `Kubernetes` |
+| **[perfume-ecommerce-storefront](https://github.com/Felobater-Dawoud/perfume-ecommerce-storefront)** | Luxury fragrance storefront featuring multi-facet catalog filtering, persistent guest cart state, and a streamlined WhatsApp checkout workflow. | `Next.js`, `TypeScript`, `Tailwind CSS`, `Jest`, `Cypress` |
+| **[NexaMart](https://github.com/Felobater-Dawoud/NexaMart)** | Multi-page responsive e-commerce web application implementing client-side authentication, product catalog browsing, and shopping cart management. | `HTML5`, `CSS3`, `JavaScript`, `Bootstrap` |
+
+## Credentials & Leadership
+
+- **Networking & Infrastructure Instruction:** Certified Cisco Networking Academy Instructor (**CCNA**, **CCNP Enterprise**, **CyberOps**, **DevNet**) & **CCST**
+- **Artificial Intelligence:** **Google AI Professional Certificate** & **Huawei HCIA-AI**
+- **Finance & Corporate Experience:** **CMA (Parts 1 & 2)** & **CIB Summer Internship Alumnus**
+
+## GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Felobater-Dawoud&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="Felobater Dawoud GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felobater-Dawoud&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Felobater Dawoud Most Used Languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+</p>
+
+## Support My Work
+
+If you find my open-source projects or educational tools valuable, you can support my work directly:
+
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Felobater0329)
