@@ -21,6 +21,11 @@ Software Engineer bridging **Full-Stack & Mobile Engineering**, **Network Securi
 
 > *"Engineering secure, scalable software aligned with measurable business value."*
 
+## Current Focus
+
+- **Active Development:** Expanding [`OS-Concept-Book-3D`](https://github.com/Felobater-Dawoud/OS-Concept-Book-3D), an interactive 3D Operating Systems hardware and algorithm simulator.
+- **Certifications:** Preparing for international **AWS** and **Cisco CCNA** certification exams.
+
 ## Technical Stack
 
 | Domain | Technologies |
@@ -76,3 +81,7 @@ Software Engineer bridging **Full-Stack & Mobile Engineering**, **Network Securi
 If you find my open-source projects or educational tools valuable, you can support my work directly:
 
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Felobater0329)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=1F2937&amp;height=80&amp;section=footer" alt="Footer Banner" width="100%" />
+</p>
