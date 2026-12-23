@@ -2,11 +2,14 @@
 
 # Felobater Dawoud
 
-<p><strong>Software Engineer &nbsp;|&nbsp; Network &amp; Cloud Infrastructure &nbsp;|&nbsp; AI &amp; FinTech</strong></p>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1200&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=34&amp;lines=Full-Stack+%26+Mobile+Engineer;Network+%26+Cloud+Infrastructure;AI+%26+FinTech+Solutions;Certified+Cisco+NetAcad+Instructor" alt="Full-Stack and Mobile Engineer | Network and Cloud Infrastructure | AI and FinTech Solutions | Certified Cisco NetAcad Instructor" />
+</p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/felobater-dawoud-642977359/)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/felobater-dawoud-soliman-samouel/badges)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:01142792668a@gmail.com)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/felobatsoliman)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:felobaterdawoudsoliman@gmail.com)
 
 </div>
 
@@ -37,10 +40,12 @@ Software Engineer bridging **Full-Stack & Mobile Engineering**, **Network Securi
 | **[kcna-interactive-quiz](https://github.com/Felobater-Dawoud/kcna-interactive-quiz)** | Interactive exam-preparation web application and comprehensive question bank for the CNCF Kubernetes and Cloud Native Associate (KCNA) certification. | `HTML5`, `CSS3`, `JavaScript`, `Kubernetes` |
 | **[perfume-ecommerce-storefront](https://github.com/Felobater-Dawoud/perfume-ecommerce-storefront)** | Luxury fragrance storefront featuring multi-facet catalog filtering, persistent guest cart state, and a streamlined WhatsApp checkout workflow. | `Next.js`, `TypeScript`, `Tailwind CSS`, `Jest`, `Cypress` |
 | **[NexaMart](https://github.com/Felobater-Dawoud/NexaMart)** | Multi-page responsive e-commerce web application implementing client-side authentication, product catalog browsing, and shopping cart management. | `HTML5`, `CSS3`, `JavaScript`, `Bootstrap` |
+| **[felo-desktop-pet](https://github.com/Felobater-Dawoud/felo-desktop-pet)** | Lightweight Windows desktop companion featuring pixel-art routines, focus timer, system tray controls, and auto-start. | `Tauri v2`, `JavaScript`, `Rust`, `HTML5`, `CSS3` |
 | **[Medaura Healthcare Platform](https://www.behance.net/felobatsoliman)** | End-to-end UI/UX case study published on Behance UI/UX Portfolio, designing accessible patient journeys and streamlined digital healthcare workflows. | `UI/UX Design`, `Figma`, `Adobe XD`, `Behance` |
 
 ## Credentials & Leadership
 
+- **Education:** B.Sc. in Computer Science & Artificial Intelligence, **Beni-Suef University** (Ranked 1st in Class for 2 consecutive years).
 - **Technical Leadership & Speaking:** Front-End Board Member at **IEEE Beni-Suef Branch**; International Guest Speaker on AI & UI/UX Workflows (**GHRCEMN, India**).
 - **Networking & Security Instruction:** Certified Cisco Networking Academy Instructor (**CCNA**, **CCNP Enterprise**, **CyberOps**, **DevNet**), **CCST**, and **Certified Cybersecurity Educator Professional (CCEP)**.
 - **Global Fellowships & Cloud:** **Matsuo Lab GCI World 2026** (The University of Tokyo), **Andela x CNCF Kubernetes Program (LFS250)**, **McKinsey.org Forward Program**, and **AWS Academy** (Cloud Practitioner & Solutions Architect).
